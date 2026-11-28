@@ -1,0 +1,86 @@
+# Alexander Domnichev
+
+**Python developer & economist.** I build AI automation, Telegram bots, web apps and data pipelines — and I come from 20 years in sales, procurement and recruitment, so I start from the business process and the numbers.
+
+Remote only · Written English and German · Russian native
+📫 domnichevalexander@gmail.com · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev)
+
+---
+
+## What I do
+
+- **AI automation** — OpenAI & Anthropic Claude APIs, document Q&A with RAG (ChromaDB, FAISS), AI agents, automated reports
+- **Telegram** — bots and Mini Apps (aiogram, python-telegram-bot): forms, lead capture, AI dialogs, Google Sheets & DB integration
+- **Web** — React / TypeScript front-ends, Node.js / Express back-ends, REST APIs, SQLite
+- **Data** — web scraping incl. dynamic pages (Selenium), CSV/Excel/JSON, CRM integrations, automated tests
+- **Game dev** — Unity 6.3 (C#), game design, Blender for 3D assets
+- **Applied cryptography & high-performance computing** — digital-signature analysis (ECDSA / Schnorr), number theory and lattice-reduction algorithms, compute-heavy pipelines over tens of millions of records in Python, Rust and C++
+- **Infrastructure** — Linux VPS, Docker, Nginx, HTTPS, background services, backups
+
+**Stack:** Python · JavaScript / TypeScript · C# · SQL · Bash · React · Node.js / Express · aiogram · Selenium · OpenAI / Anthropic / Gemini APIs · RAG · Unity · Blender · Docker · Nginx · Linux · Git
+
+---
+
+## Selected work
+
+### Order & job monitoring system (Python)
+Tracks ~200 sources with rate-limited collectors, a scheduler, SQLite storage, LLM-assisted review of every finding, and **1,200+ automated tests**. Собственный продукт; код приватный, показываю подход.
+
+```python
+# A route is read only when it is enabled — checked again even
+# after a between-request pause, so a disabled source never leaks into a run.
+def route_allowed(conn, route_id):
+    if requires_explicit_enable(route_id) and not route_is_enabled(conn, route_id):
+        return False, f"route {route_id} is disabled"
+    ...
+```
+
+### El Pockets — political-economy management sim *(in development)*
+A city-state dictator simulator built in **Unity** (C#): run the economy, politics and population of an island while staying in power. ~65 commits and a deep web of interlocking systems — construction and economy, six-good trade with sanctions and bypasses, a bank with loans, IMF programs and elite deposits, migration with social classes, factions, parties and elections, tourism and policing, propaganda and media, war, and **146 scripted event assets** with branching choices and delayed consequences. Clean architecture: dependency injection (VContainer), ScriptableObjects for data, systems behind interfaces, full save/load with autosave. 2D art pipeline: models built in **Blender** and rendered to sprites. Grew out of an earlier **React / TypeScript** web prototype (Express, SQLite, Google Gemini API). Still in development.
+
+```csharp
+public class EconomyService : IEconomyService
+{
+    private readonly GameResourcesSO _resources;
+
+    [Inject]
+    public EconomyService(GameResourcesSO resources) => _resources = resources;
+
+    public bool Embezzle(int amount)
+    {
+        if (_resources.Treasury < amount) return false;
+        _resources.AddTreasury(-amount);
+        _resources.AddPersonalAccount(amount);
+        _resources.ModifyHappiness(-5);   // penalty for stealing
+        return true;
+    }
+}
+```
+
+### SashaGame — portfolio & testing platform (TypeScript)
+Full-stack: React + Tailwind front-end, **Express + SQLite** back-end, admin panel, REST API, robots & sitemap.
+
+```ts
+app.get("/api/games", (req, res) => {
+  const games = db.prepare("SELECT * FROM games ORDER BY created_at DESC").all();
+  res.json(games);
+});
+```
+
+### Telegram bots & automation (Python)
+Business bots: menus, forms, order flows, Google Sheets and database integration, deployed on a Linux VPS.
+
+```python
+@dp.message(Command("order"))
+async def start_order(message: Message, state: FSMContext):
+    await state.set_state(Order.name)
+    await message.answer("What's your name?")
+```
+
+### csvcount — small, clean CLI (Python, stdlib only)
+Counts CSV data rows (quoted newlines handled), with unit tests and documented exit codes — an example of how I keep even small tools tidy and tested.
+
+---
+
+## How I work
+Written requirements and acceptance criteria first, small verified steps, tests before delivery, clear written reports. I use Claude Code and Codex daily, reviewing every change before commit. Client work is under confidentiality, so most code is private — happy to walk through the approach.
