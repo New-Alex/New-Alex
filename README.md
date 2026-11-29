@@ -68,13 +68,28 @@ app.get("/api/games", (req, res) => {
 ```
 
 ### Telegram bots & automation (Python)
-Business bots: menus, forms, order flows, Google Sheets and database integration, deployed on a Linux VPS.
+Business bots for clients: menus, forms, order flows, AI dialogs, Google Sheets and database integration, deployed on a Linux VPS. Client code stays with the clients.
+
+**Now in development — a companion bot for the order monitoring system** (aiogram 3). It sends the owner the latest lists of orders and vacancies, splits long lists into Telegram-sized messages without cutting an item in half, and answers only the owner's chat: it never writes to anyone else.
 
 ```python
-@dp.message(Command("order"))
-async def start_order(message: Message, state: FSMContext):
-    await state.set_state(Order.name)
-    await message.answer("What's your name?")
+router = Router()
+router.message.filter(F.chat.id == OWNER_CHAT_ID)  # everyone else is ignored
+
+def chunks(text: str, size: int = 3500):
+    """Split on line breaks so a list item is never cut in half."""
+    part = ""
+    for line in text.splitlines(keepends=True):
+        if len(part) + len(line) > size and part:
+            yield part
+            part = ""
+        part += line
+    if part:
+        yield part
+
+@router.message(Command("orders"))
+async def orders(message: Message) -> None:
+    await send_list(message, "orders", "Orders")
 ```
 
 ### csvcount — small, clean CLI (Python, stdlib only)
