@@ -3,7 +3,7 @@
 **Python developer & economist.** I build AI automation, Telegram bots, web apps and data pipelines — and I come from 20 years in sales, procurement and recruitment, so I start from the business process and the numbers.
 
 Remote only · Written English and German · Russian native
-📫 domnichevalexander@gmail.com · [GitHub](https://github.com/New-Alex) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev)
+📫 domnichevalexander@gmail.com · [GitHub](https://github.com/New-Alex) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
 
 ---
 
