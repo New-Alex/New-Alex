@@ -1,6 +1,6 @@
 # Alexander Domnichev
 
-**Python developer & economist.** I build AI automation, Telegram bots, web apps and data pipelines — and I come from 20 years in sales, procurement and recruitment, so I start from the business process and the numbers.
+**Python developer & economist.** I build AI automation, Telegram bots, web apps and data pipelines — and I come from 20 years in sales, procurement and recruitment, so I start from the business process and the numbers. I work solo or with a partner developer, depending on the scope — as a team of two we take web projects end to end: backend, front end and deployment.
 
 Remote only · Written English and German · Russian native
 📫 domnichevalexander@gmail.com · [GitHub](https://github.com/New-Alex) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
@@ -24,7 +24,7 @@ Remote only · Written English and German · Russian native
 ## Selected work
 
 ### Order & job monitoring system (Python)
-Tracks ~200 sources with rate-limited collectors, a scheduler, SQLite storage, LLM-assisted review of every finding, and **1,200+ automated tests**. Собственный продукт; код приватный, показываю подход.
+Tracks ~200 sources with rate-limited collectors, a scheduler, SQLite storage, LLM-assisted review of every finding, and **1,200+ automated tests**. My own product; the code is private, happy to walk through the approach.
 
 ```python
 # A route is read only when it is enabled — checked again even
@@ -94,6 +94,16 @@ async def orders(message: Message) -> None:
 
 ### csvcount — small, clean CLI (Python, stdlib only)
 Counts CSV data rows (quoted newlines handled), with unit tests and documented exit codes — an example of how I keep even small tools tidy and tested.
+
+### Team projects — full-cycle web delivery
+Projects we built as a team of two with my partner developer (client work, shown with permission; client names omitted):
+
+- **Catalog website for a SIP-house builder** — Next.js front end with SEO (sitemap, robots, analytics), FastAPI + PostgreSQL API for house projects and a blog, React admin panel with image upload, reordering and Telegram login; Docker, Nginx, HTTPS, automated deploy via GitHub Actions, pytest.
+- **Members' web app for a community club** — Telegram login with JWT and token refresh, an SOS button that posts incident alerts to the club's Telegram group topic, events and partner-offer pages; FastAPI, PostgreSQL, Alembic, React/Vite, Redux Toolkit, CI/CD.
+- **Restaurant menu app + admin panel** — categories and dishes management, Firebase auth; React, TypeScript, Redux.
+- **Product-catalog website for a grain and legume producer** — catalog, slider, interactive map, animations; React, Tailwind.
+
+**Team stack:** FastAPI · PostgreSQL · SQLAlchemy / Alembic · Next.js · React · Redux Toolkit · Docker · Nginx · GitHub Actions
 
 ---
 
