@@ -1,9 +1,10 @@
 # Alexander Domnichev
 
-**Python developer & economist.** I build AI automation, Telegram bots, web apps and data pipelines — and I come from 20 years in sales, procurement and recruitment, so I start from the business process and the numbers. I work solo or with a partner developer, depending on the scope — as a team of two we take web projects end to end: backend, front end and deployment.
+**Developer: automation, AI integrations and web tools for business.** I build tools that take manual work off a business: Telegram bots, data pipelines, web apps and AI assistants. Before I started coding full time in 2024, I spent 17 years in sales, procurement and recruitment, up to regional sales director, so I start from the business problem and the numbers, then pick the tech. For bigger web projects I work with a partner developer and deliver the full cycle, from API to deploy.
 
-Remote only · Written English and German · Russian native
-📫 domnichevalexander@gmail.com · [GitHub](https://github.com/New-Alex) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
+Remote · GMT+3 · Written English and German · Russian native  
+Most client work is under NDA, so full projects are private. Below are selected parts of the code; I'm glad to walk you through the architecture of any project.  
+📫 domnichevalexander@gmail.com · [Demo websites](https://new-alex.github.io/website-demos/) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
 
 ---
 
