@@ -1,28 +1,35 @@
 # Alexander Domnichev
 
-**Developer: automation, AI integrations and web tools for business.** I build tools that take manual work off a business: Telegram bots, data pipelines, web apps and AI assistants. Before I started coding full time in 2024, I spent 17 years in sales, procurement and recruitment, up to regional sales director, so I start from the business problem and the numbers, then pick the tech. For bigger web projects I work with a partner developer and deliver the full cycle, from API to deploy.
+**Software developer: Python, TypeScript, automation, API integrations and LLM agents.** I write code for people who run a P&L: 17 years in sales, procurement and hiring (up to regional sales director, team of 100) come before development, so I start from the process and the numbers.
 
-Remote · GMT+3 · Written English and German · Russian native  
-Most client work is under NDA, so full projects are private. Below are selected parts of the code; I'm glad to walk you through the architecture of any project.  
+**Open source:** [AD Build Log](https://github.com/New-Alex/ad-build-log), a review panel for AI coding agents (MIT, v1.0.0, 135 tests, CI on Windows, macOS and Linux). A task closes only when each criterion has a test that fails without the fix and a person signs off.
+
+Telegram bots for 16 clients, OpenAI and Anthropic integrations, a private job-listing monitor over about 200 sources that saves 2 to 3 hours of search a day, web apps with a partner developer.
+
+Remote · GMT+3 · Russian native, English and German written
+Client names are confidential; selected code and architecture walkthroughs on request.
 📫 domnichevalexander@gmail.com · [Demo websites](https://new-alex.github.io/website-demos/) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
 
 ---
 
 ## What I do
 
-- **AI automation** — OpenAI & Anthropic Claude APIs, document Q&A with RAG (ChromaDB, FAISS), AI agents, automated reports
-- **Telegram** — bots and Mini Apps (aiogram, python-telegram-bot): forms, lead capture, AI dialogs, Google Sheets & DB integration
-- **Web** — React / TypeScript front-ends, Node.js / Express back-ends, REST APIs, SQLite
-- **Data** — web scraping incl. dynamic pages (Selenium), CSV/Excel/JSON, CRM integrations, automated tests
-- **Game dev** — Unity 6.3 (C#), game design, Blender for 3D assets
-- **Applied cryptography & high-performance computing** — digital-signature analysis (ECDSA / Schnorr), number theory and lattice-reduction algorithms, compute-heavy pipelines over tens of millions of records in Python, Rust and C++
-- **Infrastructure** — Linux VPS, Docker, Nginx, HTTPS, background services, backups
+- **AI automation**: OpenAI & Anthropic Claude APIs, document Q&A with RAG (ChromaDB, FAISS), AI agents, automated reports
+- **Telegram**: bots and Mini Apps (aiogram, python-telegram-bot): forms, lead capture, AI dialogs, Google Sheets & DB integration
+- **Web**: React / TypeScript front-ends, Node.js / Express back-ends, REST APIs, SQLite
+- **Data**: web scraping incl. dynamic pages (Selenium), CSV/Excel/JSON, CRM integrations, automated tests
+- **Game dev**: Unity 6.3 (C#), game design, Blender for 3D assets
+- **Applied cryptography & high-performance computing**: digital-signature analysis (ECDSA / Schnorr), number theory and lattice-reduction algorithms, compute-heavy pipelines over tens of millions of records in Python, Rust and C++
+- **Infrastructure**: Linux VPS, Docker, Nginx, HTTPS, background services, backups
 
 **Stack:** Python · JavaScript / TypeScript · C# · SQL · Bash · React · Node.js / Express · aiogram · Selenium · OpenAI / Anthropic / Gemini APIs · RAG · Unity · Blender · Docker · Nginx · Linux · Git
 
 ---
 
 ## Selected work
+
+### AD Build Log: review panel for AI coding agents (Python, open source)
+[github.com/New-Alex/ad-build-log](https://github.com/New-Alex/ad-build-log) · MIT · v1.0.0. A task closes only when every acceptance criterion is backed by a test that fails without the fix, and a person signs off. Agents connect over MCP but cannot accept their own work. 135 automated tests in CI on Windows, macOS and Linux.
 
 ### Order & job monitoring system (Python)
 Tracks ~200 sources with rate-limited collectors, a scheduler, SQLite storage, LLM-assisted review of every finding, and **1,200+ automated tests**. My own product; the code is private, happy to walk through the approach.
@@ -36,8 +43,8 @@ def route_allowed(conn, route_id):
     ...
 ```
 
-### El Pockets — political-economy management sim *(in development)*
-A city-state dictator simulator built in **Unity** (C#): run the economy, politics and population of an island while staying in power. ~65 commits and a deep web of interlocking systems — construction and economy, six-good trade with sanctions and bypasses, a bank with loans, IMF programs and elite deposits, migration with social classes, factions, parties and elections, tourism and policing, propaganda and media, war, and **146 scripted event assets** with branching choices and delayed consequences. Clean architecture: dependency injection (VContainer), ScriptableObjects for data, systems behind interfaces, full save/load with autosave. 2D art pipeline: models built in **Blender** and rendered to sprites. Grew out of an earlier **React / TypeScript** web prototype (Express, SQLite, Google Gemini API). Still in development.
+### El Pockets, political-economy management sim *(in development)*
+A city-state dictator simulator built in **Unity** (C#): run the economy, politics and population of an island while staying in power. ~65 commits and a deep web of interlocking systems, construction and economy, six-good trade with sanctions and bypasses, a bank with loans, IMF programs and elite deposits, migration with social classes, factions, parties and elections, tourism and policing, propaganda and media, war, and **146 scripted event assets** with branching choices and delayed consequences. Clean architecture: dependency injection (VContainer), ScriptableObjects for data, systems behind interfaces, full save/load with autosave. 2D art pipeline: models built in **Blender** and rendered to sprites. Grew out of an earlier **React / TypeScript** web prototype (Express, SQLite, Google Gemini API). Still in development.
 
 ```csharp
 public class EconomyService : IEconomyService
@@ -58,7 +65,7 @@ public class EconomyService : IEconomyService
 }
 ```
 
-### SashaGame — portfolio & testing platform (TypeScript)
+### SashaGame, portfolio & testing platform (TypeScript)
 Full-stack: React + Tailwind front-end, **Express + SQLite** back-end, admin panel, REST API, robots & sitemap.
 
 ```ts
@@ -71,7 +78,7 @@ app.get("/api/games", (req, res) => {
 ### Telegram bots & automation (Python)
 Business bots for clients: menus, forms, order flows, AI dialogs, Google Sheets and database integration, deployed on a Linux VPS. Client code stays with the clients.
 
-**Now in development — a companion bot for the order monitoring system** (aiogram 3). It sends the owner the latest lists of orders and vacancies, splits long lists into Telegram-sized messages without cutting an item in half, and answers only the owner's chat: it never writes to anyone else.
+**Now in development, a companion bot for the order monitoring system** (aiogram 3). It sends the owner the latest lists of orders and vacancies, splits long lists into Telegram-sized messages without cutting an item in half, and answers only the owner's chat: it never writes to anyone else.
 
 ```python
 router = Router()
@@ -93,20 +100,20 @@ async def orders(message: Message) -> None:
     await send_list(message, "orders", "Orders")
 ```
 
-### csvcount — small, clean CLI (Python, stdlib only)
-Counts CSV data rows (quoted newlines handled), with unit tests and documented exit codes — an example of how I keep even small tools tidy and tested.
+### csvcount, small, clean CLI (Python, stdlib only)
+Counts CSV data rows (quoted newlines handled), with unit tests and documented exit codes, an example of how I keep even small tools tidy and tested.
 
-### Team projects — full-cycle web delivery
+### Team projects, full-cycle web delivery
 Projects we built as a team of two with my partner developer (client work, shown with permission; client names omitted):
 
-- **Catalog website for a SIP-house builder** — Next.js front end with SEO (sitemap, robots, analytics), FastAPI + PostgreSQL API for house projects and a blog, React admin panel with image upload, reordering and Telegram login; Docker, Nginx, HTTPS, automated deploy via GitHub Actions, pytest.
-- **Members' web app for a community club** — Telegram login with JWT and token refresh, an SOS button that posts incident alerts to the club's Telegram group topic, events and partner-offer pages; FastAPI, PostgreSQL, Alembic, React/Vite, Redux Toolkit, CI/CD.
-- **Restaurant menu app + admin panel** — categories and dishes management, Firebase auth; React, TypeScript, Redux.
-- **Product-catalog website for a grain and legume producer** — catalog, slider, interactive map, animations; React, Tailwind.
+- **Catalog website for a SIP-house builder**: Next.js front end with SEO (sitemap, robots, analytics), FastAPI + PostgreSQL API for house projects and a blog, React admin panel with image upload, reordering and Telegram login; Docker, Nginx, HTTPS, automated deploy via GitHub Actions, pytest.
+- **Members' web app for a community club**: Telegram login with JWT and token refresh, an SOS button that posts incident alerts to the club's Telegram group topic, events and partner-offer pages; FastAPI, PostgreSQL, Alembic, React/Vite, Redux Toolkit, CI/CD.
+- **Restaurant menu app + admin panel**: categories and dishes management, Firebase auth; React, TypeScript, Redux.
+- **Product-catalog website for a grain and legume producer**: catalog, slider, interactive map, animations; React, Tailwind.
 
 **Team stack:** FastAPI · PostgreSQL · SQLAlchemy / Alembic · Next.js · React · Redux Toolkit · Docker · Nginx · GitHub Actions
 
 ---
 
 ## How I work
-Written requirements and acceptance criteria first, small verified steps, tests before delivery, clear written reports. I use Claude Code and Codex daily, reviewing every change before commit. Client work is under confidentiality, so most code is private — happy to walk through the approach.
+Written requirements and acceptance criteria first, small verified steps, tests before delivery, clear written reports. I use Claude Code and Codex daily, reviewing every change before commit. Client work is under confidentiality, so most code is private, happy to walk through the approach.
