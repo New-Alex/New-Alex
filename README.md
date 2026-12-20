@@ -1,10 +1,10 @@
 # Alexander Domnichev
 
-**Software developer: Python, TypeScript, automation, API integrations and LLM agents.** I write code for people who run a P&L: 17 years in sales, procurement and hiring (up to regional sales director, team of 100) come before development, so I start from the process and the numbers.
+**Automation & AI developer for business teams: Python, TypeScript, API integrations and LLM agents.** I build bots, data pipelines and AI assistants that take hours of manual work off a team. Twenty years running sales, procurement, hiring and finance (regional sales director, team of 100) mean I start from your process and your numbers.
 
 **Open source:** [AD Build Log](https://github.com/New-Alex/ad-build-log), a review panel for AI coding agents (MIT, v1.0.0, 135 tests, CI on Windows, macOS and Linux). A task closes only when each criterion has a test that fails without the fix and a person signs off.
 
-Telegram bots for 16 clients, OpenAI and Anthropic integrations, a private job-listing monitor over about 200 sources that saves 2 to 3 hours of search a day, web apps with a partner developer.
+Telegram bots for 16 clients, OpenAI and Anthropic integrations, a private monitor over about 200 job and tender sources that saves 2 to 3 hours of search a day, and full-cycle web apps built as a two-developer team.
 
 Remote · GMT+3 · Russian native, English and German written
 Client names are confidential; selected code and architecture walkthroughs on request.
@@ -44,7 +44,7 @@ def route_allowed(conn, route_id):
 ```
 
 ### El Pockets, political-economy management sim *(in development)*
-A city-state dictator simulator built in **Unity** (C#): run the economy, politics and population of an island while staying in power. ~65 commits and a deep web of interlocking systems, construction and economy, six-good trade with sanctions and bypasses, a bank with loans, IMF programs and elite deposits, migration with social classes, factions, parties and elections, tourism and policing, propaganda and media, war, and **146 scripted event assets** with branching choices and delayed consequences. Clean architecture: dependency injection (VContainer), ScriptableObjects for data, systems behind interfaces, full save/load with autosave. 2D art pipeline: models built in **Blender** and rendered to sprites. Grew out of an earlier **React / TypeScript** web prototype (Express, SQLite, Google Gemini API). Still in development.
+A city-state dictator simulator built in **Unity** (C#): run the economy, politics and population of an island while staying in power. ~65 commits and a deep web of interlocking systems, construction and economy, six-good trade with sanctions and bypasses, a bank with loans, IMF programs and elite deposits, migration with social classes, factions, parties and elections, tourism and policing, propaganda and media, war, and **146 scripted event assets** with branching choices and delayed consequences. Clean architecture: dependency injection (VContainer), ScriptableObjects for data, systems behind interfaces, full save/load with autosave. 2D art pipeline: models built in **Blender** and rendered to sprites. Grew out of an earlier **React / TypeScript** web prototype (Express, SQLite, Google Gemini API).
 
 ```csharp
 public class EconomyService : IEconomyService
@@ -104,7 +104,7 @@ async def orders(message: Message) -> None:
 Counts CSV data rows (quoted newlines handled), with unit tests and documented exit codes, an example of how I keep even small tools tidy and tested.
 
 ### Team projects, full-cycle web delivery
-Projects we built as a team of two with my partner developer (client work, shown with permission; client names omitted):
+Projects built as a two-developer team (client work, shown with permission; client names omitted):
 
 - **Catalog website for a SIP-house builder**: Next.js front end with SEO (sitemap, robots, analytics), FastAPI + PostgreSQL API for house projects and a blog, React admin panel with image upload, reordering and Telegram login; Docker, Nginx, HTTPS, automated deploy via GitHub Actions, pytest.
 - **Members' web app for a community club**: Telegram login with JWT and token refresh, an SOS button that posts incident alerts to the club's Telegram group topic, events and partner-offer pages; FastAPI, PostgreSQL, Alembic, React/Vite, Redux Toolkit, CI/CD.
@@ -117,3 +117,5 @@ Projects we built as a team of two with my partner developer (client work, shown
 
 ## How I work
 Written requirements and acceptance criteria first, small verified steps, tests before delivery, clear written reports. I use Claude Code and Codex daily, reviewing every change before commit. Client work is under confidentiality, so most code is private, happy to walk through the approach.
+
+Send me the process that eats your team's hours, and I'll reply with a plan and an estimate.
