@@ -2,13 +2,15 @@
 
 **Automation & AI developer for business teams: Python, TypeScript, API integrations and LLM agents.** I build bots, data pipelines and AI assistants that take hours of manual work off a team. Twenty years running sales, procurement, hiring and finance (regional sales director, team of 100) mean I start from your process and your numbers.
 
-**Open source:** [AD Build Log](https://github.com/New-Alex/ad-build-log), a review panel for AI coding agents (MIT, v1.0.0, 135 tests, CI on Windows, macOS and Linux). A task closes only when each criterion has a test that fails without the fix and a person signs off.
+**See my work:** [four case studies with live demos and short videos](https://new-alex.github.io/work/): a car import calculator, a Telegram order bot, a listing monitor and AI answers with source checks.
+
+**Open source:** [AD Build Log](https://github.com/New-Alex/ad-build-log), a review panel for AI coding agents (MIT, automated tests in CI on Windows, macOS and Linux). A task closes only when each criterion has a test that fails without the fix and a person signs off.
 
 Telegram bots for 16 clients, OpenAI and Anthropic integrations, a private monitor over about 200 job and tender sources that saves 2 to 3 hours of search a day, and full-cycle web apps built as a two-developer team.
 
 Remote · GMT+3 · Russian native, English and German written
 Client names are confidential; selected code and architecture walkthroughs on request.
-📫 domnichevalexander@gmail.com · [Demo websites](https://new-alex.github.io/website-demos/) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
+📫 domnichevalexander@gmail.com · [Case studies](https://new-alex.github.io/work/) · [Demo websites](https://new-alex.github.io/website-demos/) · [LinkedIn](https://www.linkedin.com/in/alexander-domnichev) · [Telegram Build Log](https://t.me/domnichev_build)
 
 ---
 
@@ -29,7 +31,7 @@ Client names are confidential; selected code and architecture walkthroughs on re
 ## Selected work
 
 ### AD Build Log: review panel for AI coding agents (Python, open source)
-[github.com/New-Alex/ad-build-log](https://github.com/New-Alex/ad-build-log) · MIT · v1.0.0. A task closes only when every acceptance criterion is backed by a test that fails without the fix, and a person signs off. Agents connect over MCP but cannot accept their own work. 135 automated tests in CI on Windows, macOS and Linux.
+[github.com/New-Alex/ad-build-log](https://github.com/New-Alex/ad-build-log) · MIT. A task closes only when every acceptance criterion is backed by a test that fails without the fix, and a person signs off. Agents connect over MCP but cannot accept their own work. Automated tests run in CI on Windows, macOS and Linux.
 
 ### Order & job monitoring system (Python)
 Tracks ~200 sources with rate-limited collectors, a scheduler, SQLite storage, LLM-assisted review of every finding, and **1,200+ automated tests**. My own product; the code is private, happy to walk through the approach.
